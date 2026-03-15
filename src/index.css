@@ -1,0 +1,19 @@
+@import "tailwindcss";
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+*::-webkit-scrollbar {
+  display: none;
+}
+
+html,
+body {
+  min-height: 100%;
+  background: #020618;
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 50px;
+}
